@@ -138,7 +138,7 @@ function PortalPicker({ onPick }: { onPick: (p: "admin" | "staff") => void }) {
       <div className="w-full max-w-sm rounded-md border bg-card p-8 shadow-sm">
         <div className="mb-8 flex items-center gap-3">
           <img
-            src="/logo.png"
+            src="/fax-logo.png?v=2"
             alt="NYC Home Rehab"
             className="size-10 shrink-0 rounded object-contain"
           />
@@ -205,7 +205,7 @@ function LoginForm({ portal, onBack }: { portal: "admin" | "staff"; onBack: () =
       <div className="w-full max-w-sm rounded-md border bg-card p-8 shadow-sm">
         <div className="mb-8 flex items-center gap-3">
           <img
-            src="/logo.png"
+            src="/fax-logo.png?v=2"
             alt="NYC Home Rehab"
             className="size-10 shrink-0 rounded object-contain"
           />
